@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Basketball Socreboard</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="home">
+        <h3 class="heading-1">HOME</h3>
+        <div class="plate">
+          <h1 class="score" id="home-score">0</h1>
+        </div>
+        <div class="buttons">
+          <button class="btn" id="home-add-1" onclick="homeAdd1()">
+            +1 POINT
+          </button>
+          <button class="btn" id="home-add-2" onclick="homeAdd2()">
+            +2 POINTS
+          </button>
+          <button class="btn" id="home-add-3" onclick="homeAdd3()">
+            +3 POINTS
+          </button>
+          <!-- <button class="btn" id="home-reset" onclick="reset()">RESET</button> -->
+        </div>
+      </div>
+      <div class="reset-btn">
+        <button class="btn" id="home-reset" onclick="reset()">RESET</button>
+      </div>
+      <div class="guest">
+        <h3 class="heading-1">GUEST</h3>
+        <div class="plate">
+          <h1 class="score" id="guest-score">0</h1>
+        </div>
+        <div class="buttons">
+          <button class="btn" id="guest-add-1" onclick="guestAdd1()">
+            +1 POINT
+          </button>
+          <button class="btn" id="guest-add-2" onclick="guestAdd2()">
+            +2 POINTS
+          </button>
+          <button class="btn" id="guest-add-3" onclick="guestAdd3()">
+            +3 POINTS
+          </button>
+          <!-- <button class="btn" id="guest-reset" onclick="reset()">RESET</button> -->
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
